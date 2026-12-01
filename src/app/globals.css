@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #faf6ee;
+  --color-paper: #fffdf8;
+  --color-ink: #1f2a22;
+  --color-muted: #5d6a60;
+  --color-pine: #2f4a3a;
+  --color-pine-deep: #1c3026;
+  --color-marigold: #e0992a;
+  --color-marigold-soft: #f6e3bd;
+  --color-rose: #b8456b;
+  --color-line: #e6dcc9;
+  --font-sans: var(--ff-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--ff-display), var(--ff-body), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-marigold);
+  outline-offset: 2px;
+}
+
+/* Header text settles into place on load. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+.rise {
+  animation: rise 0.6s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    animation: none;
+  }
+}
+
+/* Long-form text rendered from markdown (village descriptions, blog posts). */
+.prose-ukhyang {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  overflow-wrap: break-word;
+}
+.prose-ukhyang > * + * {
+  margin-top: 1.1em;
+}
+.prose-ukhyang h2,
+.prose-ukhyang h3 {
+  font-family: var(--font-display);
+  color: var(--color-pine-deep);
+  line-height: 1.25;
+  margin-top: 1.8em;
+}
+.prose-ukhyang h2 {
+  font-size: 1.6rem;
+}
+.prose-ukhyang h3 {
+  font-size: 1.25rem;
+}
+.prose-ukhyang a {
+  color: var(--color-rose);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-ukhyang ul,
+.prose-ukhyang ol {
+  padding-left: 1.4em;
+}
+.prose-ukhyang ul {
+  list-style: disc;
+}
+.prose-ukhyang ol {
+  list-style: decimal;
+}
+.prose-ukhyang li + li {
+  margin-top: 0.35em;
+}
+.prose-ukhyang blockquote {
+  border-left: 3px solid var(--color-marigold);
+  padding-left: 1em;
+  color: var(--color-muted);
+  font-style: italic;
+}
+.prose-ukhyang img {
+  border-radius: 0.75rem;
+  max-width: 100%;
+  height: auto;
+}
+.prose-ukhyang code {
+  background: var(--color-marigold-soft);
+  border-radius: 0.25rem;
+  padding: 0.1em 0.35em;
+  font-size: 0.9em;
+}
+.prose-ukhyang hr {
+  border-color: var(--color-line);
+  margin-block: 2em;
+}
+
+/* Letter-spacing splits Devanagari conjuncts apart, so Hindi text never uses it. */
+:lang(hi) [class*="tracking-"] {
+  letter-spacing: normal;
+}

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { PhotoTile, VillageCard } from "@/components/site/cards";
-import { Markdown } from "@/components/site/Markdown";
+import { InlineMarkdown, Markdown } from "@/components/site/Markdown";
 import { PageBand } from "@/components/site/SiteChrome";
 import {
   getPhotosForVillage,
@@ -11,6 +11,7 @@ import {
   getVillageBySlug,
 } from "@/lib/data";
 import { getDictionary } from "@/lib/dictionaries";
+import { splitGlance } from "@/lib/glance";
 import { formatDateRange, pick } from "@/lib/i18n";
 import { sized } from "@/lib/images";
 
@@ -51,8 +52,15 @@ async function VillageContent({ params }: Pick<Props, "params">) {
   const name = pick(locale, village.nameEn, village.nameHi);
   const summary = pick(locale, village.summaryEn, village.summaryHi);
   const deity = pick(locale, village.deityEn, village.deityHi);
-  const description = pick(locale, village.descriptionEn, village.descriptionHi);
-  const hasAside = Boolean(deity) || schedule.length > 0;
+  const { facts, body: description } = splitGlance(
+    pick(locale, village.descriptionEn, village.descriptionHi),
+  );
+  // The deity has its own field; drop the fact that repeats it.
+  const glance = [
+    ...(deity ? [{ label: t.villages.deity, value: deity }] : []),
+    ...facts.filter((f) => !deity || !f.value.startsWith(deity)),
+  ];
+  const hasAside = glance.length > 0 || schedule.length > 0;
 
   return (
     <article>
@@ -78,12 +86,27 @@ async function VillageContent({ params }: Pick<Props, "params">) {
         <div className="min-w-0 max-w-3xl">{description && <Markdown>{description}</Markdown>}</div>
         {hasAside && (
           <aside className="space-y-5 lg:sticky lg:top-24 lg:self-start">
-            {deity && (
+            {glance.length > 0 && (
               <div className="rounded-2xl border border-line bg-paper p-6">
                 <h2 className="text-xs font-semibold uppercase tracking-[0.15em] text-rose">
-                  {t.villages.deity}
+                  {t.villages.glance}
                 </h2>
-                <p className="mt-2 font-display text-2xl text-pine-deep">{deity}</p>
+                <dl className="mt-4 divide-y divide-line">
+                  {glance.map((fact) => (
+                    <div key={fact.label} className="py-3 first:pt-0 last:pb-0">
+                      <dt className="text-xs font-medium text-muted">{fact.label}</dt>
+                      <dd
+                        className={`mt-0.5 ${
+                          fact.label === t.villages.deity
+                            ? "font-display text-2xl text-pine-deep"
+                            : "text-[0.95rem] leading-snug"
+                        }`}
+                      >
+                        <InlineMarkdown>{fact.value}</InlineMarkdown>
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
               </div>
             )}
             {schedule.length > 0 && (
@@ -117,9 +140,10 @@ async function VillageContent({ params }: Pick<Props, "params">) {
       {photos.length > 0 && (
         <section className="mx-auto mt-16 max-w-6xl px-4">
           <h2 className="mb-6 font-display text-4xl text-pine-deep">{t.villages.photos}</h2>
-          <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {photos.map((photo) => (
               <PhotoTile
+                crop
                 key={photo.id}
                 url={photo.url}
                 caption={pick(locale, photo.captionEn, photo.captionHi)}

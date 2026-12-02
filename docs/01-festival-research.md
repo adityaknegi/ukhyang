@@ -53,6 +53,20 @@ Mostly travel guides and folklore summaries, so treat as provisional. Used for t
 - **Travel:** Reckong Peo is about 235 km from Shimla on NH-5 (7–10 hours); Sangla about 38 km from Reckong Peo via Karcham. Indian citizens need only photo ID; foreign nationals need a Protected Area Permit beyond Jangi, issued in person at Reckong Peo. Fees reported differently (₹150–250).
 - **Still unconfirmed:** the botanical identity of Ladra (*Tricholepis furcata* in one source only); no 2025 or 2026 village dates were published online.
 
+## Village details (searched December 2026)
+
+Travel guides and blogs, mostly; used for each village's "At a glance" facts and text.
+
+- **Ribba:** about 2,745 m (sources range to 3,745 m); also called Rirang; vineyards, angoori and shudang wine; one 2010 blog names the deity Kasuraj (unconfirmed, so the deity field is blank).
+- **Moorang:** deity Ormig/Urmig/Umrig; ark of gold, brass and silver with 18 faces; satellite shrines at Thwaring, Garmang, Shilling; about 39 km beyond Kalpa; apricot blossom in April. One source gives 3,591 m, which looks wrong, so it is left out.
+- **Sapni:** Piri (Piryo) Nages temple; Sangla tehsil; about 40 km from Reckong Peo.
+- **Sangla:** about 2,650 m; Baspa valley once a lake, by tradition; Bering Nag identified by some with Jagas (Shiva).
+- **Kamru:** first seat of the Bushahr kings (later Sarahan, then Rampur); Kamakhya Devi shrine in the fort, image said to come from Guwahati; old name Mone; Badri Narayan temple said to be 15th century. Deity field changed from Badrinath to Badri Narayan.
+- **Rakcham:** about 3,050 m (2,900–3,115 m); name means "stone bridge"; partly nomadic; Shiva and Kali/Bhagwati temples. Shamshare Devta is not confirmed by these sources, so the deity field is now blank.
+- **Kalpa:** about 2,960 m; old quarter still called Chini; Hu-Bu-Lan-Kar monastery linked to Rinchen Zangpo, rebuilt after a 1959 fire; apples and chilgoza.
+- **Kothi:** 3–5 km from Reckong Peo; two wood-and-stone towers, silver repoussé doors, golden image in an ark danced by four bearers; Banasura legend.
+- **Raulane** is held at the end of winter into spring, not in deep winter; site text corrected.
+
 ## What this means for the site
 
 - A **per-village, per-year schedule** is needed, with a "confirmed / tentative" flag, instead of one fixed festival date.
@@ -80,3 +94,13 @@ Mostly travel guides and folklore summaries, so treat as provisional. Used for t
 - [Inner line permits for Kinnaur and Spiti — Discover with Dheeraj](https://discoverwithdheeraj.com/inner-line-permits-for-kinnaur-lahaul-spiti-valley)
 - [Shail Tarang: folk dances of Kinnaur — NVLI](https://apitesting.nvli.in/intangible-cultural-heritage/performing-arts/shail-tarang-folk-dances-kinnaur)
 - [Fairs and festivals of District Kinnaur — HP General Studies](https://hpgeneralstudies.com/fairs-and-festivals-of-district-kinnaur-himachal-pradesh/)
+- [Ribba village — Praveen Musafir](https://praveenmusafir.com/himachal-pradesh/kinnaur/ribba-village/)
+- [Moorang Fort — Travelling Camera](https://www.travellingcamera.com/2022/06/moorang-fort-kinnaur.html)
+- [Sapni Ukhyang — Voices of Rural India](https://www.voicesofruralindia.org/sapni-ukhyang-kinnaur/)
+- [Sangla, India — Wikipedia](https://en.wikipedia.org/wiki/Sangla,_India)
+- [Kamru Fort — Kinnaur Tourism](https://kinnaurtourism.com/pages/blog-kamru-fort.html)
+- [Kamru: 1000-year-old fort — 30 Stades](https://30stades.com/2022/12/18/kamru-fort-himachal-1000-year-old-amid-snow-capped-mountains-tourist-destination/)
+- [Rakchham — Wikipedia](https://en.wikipedia.org/wiki/Rakchham)
+- [Monasteries — Himachal Tourism](https://himachaltourism.gov.in/destination/monasteries/)
+- [Chandika Devi Temple — Lonely Planet](https://www.lonelyplanet.com/points-of-interest/chandika-devi-temple/1552853)
+- [Kothi — Kinnaur district](https://hpkinnaur.nic.in/tourist-place/kothi/)

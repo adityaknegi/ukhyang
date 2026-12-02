@@ -57,10 +57,10 @@ export default async function AboutPage() {
         <section>
           <h2 className="font-display text-3xl text-pine-deep">{t.about.stepsTitle}</h2>
           <p className="mt-3 max-w-3xl text-muted">{t.about.stepsLead}</p>
-          <ol className="mt-8 space-y-6 border-l-2 border-line pl-6">
+          <ol className="mt-8 ml-3.5 space-y-7 border-l-2 border-line pl-7">
             {t.about.steps.map((step, i) => (
               <li key={step.title} className="relative">
-                <span className="absolute top-0.5 -left-[2.4rem] grid size-7 place-items-center rounded-full bg-rose text-sm font-semibold text-white">
+                <span className="absolute top-0.5 -left-[2.625rem] grid size-7 place-items-center rounded-full bg-rose text-sm font-semibold text-white">
                   {i + 1}
                 </span>
                 <h3 className="font-display text-xl text-pine-deep">{step.title}</h3>

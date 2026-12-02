@@ -55,6 +55,20 @@ body {
 .prose-ukhyang > * + * {
   margin-top: 1.1em;
 }
+.prose-ukhyang > :first-child {
+  margin-top: 0;
+}
+.prose-ukhyang h2 + *,
+.prose-ukhyang h3 + * {
+  margin-top: 0.6em;
+}
+.prose-ukhyang strong {
+  color: var(--color-pine-deep);
+  font-weight: 600;
+}
+.prose-ukhyang li::marker {
+  color: var(--color-marigold);
+}
 .prose-ukhyang h2,
 .prose-ukhyang h3 {
   font-family: var(--font-display);

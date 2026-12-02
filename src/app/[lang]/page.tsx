@@ -272,9 +272,10 @@ export default async function HomePage() {
             href={`/${locale}/gallery`}
             linkLabel={t.home.viewAll}
           />
-          <div className="columns-2 gap-4 lg:columns-3">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {photos.map((photo) => (
               <PhotoTile
+                crop
                 key={photo.id}
                 url={photo.url}
                 caption={pick(locale, photo.captionEn, photo.captionHi)}

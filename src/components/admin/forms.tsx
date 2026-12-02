@@ -171,7 +171,10 @@ export function PhotoForm({
           )}
           <TextField name="year" label="Year taken" hint="optional" type="number" min={1900} max={2100} defaultValue={photo?.year ?? ""} />
         </Pair>
-        <TextField name="credit" label="Photographer credit" hint="optional" defaultValue={photo?.credit} />
+        <Pair>
+          <TextField name="credit" label="Photographer credit" hint="optional; include the licence for borrowed photos" defaultValue={photo?.credit} />
+          <TextField name="sourceUrl" label="Source link" hint="optional; e.g. the Wikimedia Commons page" type="url" defaultValue={photo?.sourceUrl} />
+        </Pair>
       </Section>
     </AdminForm>
   );

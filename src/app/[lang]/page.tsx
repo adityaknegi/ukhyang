@@ -279,6 +279,8 @@ export default async function HomePage() {
                 url={photo.url}
                 caption={pick(locale, photo.captionEn, photo.captionHi)}
                 meta=""
+                credit={photo.credit}
+                sourceUrl={photo.sourceUrl}
               />
             ))}
           </div>

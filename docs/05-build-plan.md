@@ -6,7 +6,7 @@
 - [x] **2. Admin login.** Admin user table, login page, middleware, create-admin script.
 - [x] **3. Admin pages.** Villages, then schedule, then blog, then photos (Cloudinary last).
 - [x] **4. Public pages.** All routes in English and Hindi, plus the visual design.
-- [x] **5. Content and SEO.** Seed draft content, page metadata, sitemap. (Share images not done yet.)
+- [x] **5. Content and SEO.** Seed draft content, page metadata, sitemap, share image, FAQ structured data.
 - [ ] **6. Deploy.** Vercel, with Neon and Cloudinary keys set as environment variables.
 
 ## Accounts to create (all free)

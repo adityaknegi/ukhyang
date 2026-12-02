@@ -10,6 +10,7 @@ export type GalleryPhoto = {
   village: string;
   year: number | null;
   credit: string;
+  sourceUrl: string;
 };
 
 const selectClass =
@@ -82,9 +83,9 @@ export function GalleryGrid({
               key={p.id}
               url={p.url}
               caption={p.caption}
-              meta={[p.village, p.year, p.credit && `${labels.credit}: ${p.credit}`]
-                .filter(Boolean)
-                .join(" · ")}
+              meta={[p.village, p.year].filter(Boolean).join(" · ")}
+              credit={p.credit && `${labels.credit}: ${p.credit}`}
+              sourceUrl={p.sourceUrl}
             />
           ))}
         </div>

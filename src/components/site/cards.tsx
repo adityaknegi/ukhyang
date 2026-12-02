@@ -130,20 +130,39 @@ export function PhotoTile({
   url,
   caption,
   meta,
+  credit = "",
+  sourceUrl = "",
 }: {
   url: string;
   caption: string;
   meta: string;
+  /** Shown after the meta line, linked to sourceUrl when there is one. */
+  credit?: string;
+  sourceUrl?: string;
 }) {
+  const creditNode = sourceUrl ? (
+    <a href={sourceUrl} target="_blank" rel="noreferrer" className="underline decoration-line underline-offset-2 hover:text-rose">
+      {credit || sourceUrl.replace(/^https:\/\/(www\.)?/, "").split("/")[0]}
+    </a>
+  ) : (
+    credit
+  );
+  const hasCredit = Boolean(credit || sourceUrl);
   return (
     <figure className="mb-4 break-inside-avoid overflow-hidden rounded-xl border border-line bg-paper">
       <a href={sized(url, 1800)} target="_blank" rel="noreferrer">
         <img src={sized(url, 700)} alt={caption} loading="lazy" className="w-full" />
       </a>
-      {(caption || meta) && (
+      {(caption || meta || hasCredit) && (
         <figcaption className="px-3 py-2 text-sm">
           {caption && <p>{caption}</p>}
-          {meta && <p className="text-xs text-muted">{meta}</p>}
+          {(meta || hasCredit) && (
+            <p className="text-xs text-muted">
+              {meta}
+              {meta && hasCredit && " · "}
+              {creditNode}
+            </p>
+          )}
         </figcaption>
       )}
     </figure>

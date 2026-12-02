@@ -42,6 +42,17 @@ These add detail but also disagree with each other, so nothing here is settled.
 - **Permits:** border villages in Pooh block (Moorang, Thangi, Nesang, Ropa) need a Protected Area Permit.
 - **Left out on purpose:** one article gives origin legends and accounts of animal sacrifice that the others do not support, and that article is of poor quality. They are not in the seeded text. Add them only from a local source.
 
+## Village deities, travel and dance (searched December 2026)
+
+Mostly travel guides and folklore summaries, so treat as provisional. Used for the deity field and the About page.
+
+- **Deities:** Sangla — Bering Nag (temple in the old lower town; its Fulaich fair in September is its busiest time). Kamru — Badrinath; folklore makes him husband of Mathi of Chitkul, with the deities of Sangla and Rakcham as her nephews. Rakcham — Shamshare Devta (spelling varies), plus a Bhagwati temple. Kothi — Chandika Devi, often called Kinnaur's most powerful deity. Moorang — Ormig Devta, housed in the Pandava fort (Tribune 2012; video of Moorang's Phulaich also shows Devi Chandika). Kalpa (older name Chini) — Narayan-Nagini temple; sources disagree on the presiding deity, so the deity field is left blank. Ribba and Sapni — nothing found.
+- **Kamru:** one account has the village oracle lead worship in the meadows before the party returns singing Ukhyang songs.
+- **Kayang dance:** men and women in a semicircle with the musicians in the centre; the *Kayang Mala* form links crossed arms like a garland. Instruments: dhol, nagara, shehnai, karnal, narsingha.
+- **Other villages named:** Kanam (with Kalpa and Moorang). One source says Rupi starts in Bhadrapada.
+- **Travel:** Reckong Peo is about 235 km from Shimla on NH-5 (7–10 hours); Sangla about 38 km from Reckong Peo via Karcham. Indian citizens need only photo ID; foreign nationals need a Protected Area Permit beyond Jangi, issued in person at Reckong Peo. Fees reported differently (₹150–250).
+- **Still unconfirmed:** the botanical identity of Ladra (*Tricholepis furcata* in one source only); no 2025 or 2026 village dates were published online.
+
 ## What this means for the site
 
 - A **per-village, per-year schedule** is needed, with a "confirmed / tentative" flag, instead of one fixed festival date.
@@ -59,3 +70,13 @@ These add detail but also disagree with each other, so nothing here is settled.
 - [Ghar in the Hills — Phulaich festival](https://gharinthehills.com/blog/phulaich-ukhyang-flower-festival-kinnaur)
 - [Rakkh Patrika — Festival of Flowers](https://rakkh.com/patrika/2021/10/19/festival-of-flowersukhyang/)
 - [HimTrails — Phulaich festival guide](https://himtrails.in/phulaich-festival-kinnaur/)
+- [Bering Nag Temple, Sangla — Tour My India](https://tourmyindia.com/states/himachal/bering-nag-temple.html)
+- [Temples & Legends of Himachal Pradesh — Kinnaur](https://hindubooks.org/temples/himachal/kinnaur/page13.htm)
+- [Chitkul — Live History India](https://livehistoryindia.com/story/places/chitkul-the-village-on-the-edge-of-india)
+- [The Tribune, Spectrum, 11 March 2012 (Moorang fort and Ormig Devta)](https://www.tribuneindia.com/2012/20120311/spectrum/main1.htm)
+- [Phulaich festival of Moorang village — video](https://www.youtube.com/watch?v=Cm2RAzKw4ss)
+- [Narayan-Nagini Temple, Kalpa — Lonely Planet](https://www.lonelyplanet.com/points-of-interest/narayan-nagini-temple/1382354)
+- [Kinnaur district — How to reach](https://hpkinnaur.nic.in/how-to-reach/)
+- [Inner line permits for Kinnaur and Spiti — Discover with Dheeraj](https://discoverwithdheeraj.com/inner-line-permits-for-kinnaur-lahaul-spiti-valley)
+- [Shail Tarang: folk dances of Kinnaur — NVLI](https://apitesting.nvli.in/intangible-cultural-heritage/performing-arts/shail-tarang-folk-dances-kinnaur)
+- [Fairs and festivals of District Kinnaur — HP General Studies](https://hpgeneralstudies.com/fairs-and-festivals-of-district-kinnaur-himachal-pradesh/)

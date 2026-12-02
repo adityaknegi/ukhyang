@@ -83,6 +83,11 @@ export const photoSchema = z.object({
   villageId: optionalId,
   year: optionalNumber(1900, 2100),
   credit: text(120),
+  sourceUrl: z
+    .string()
+    .trim()
+    .max(1000)
+    .refine((v) => v === "" || /^https:\/\//.test(v), "Source link must start with https://"),
 });
 
 export const articleSchema = z.object({

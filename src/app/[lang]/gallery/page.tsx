@@ -27,6 +27,7 @@ export default async function GalleryPage() {
             village: pick(locale, p.villageNameEn ?? "", p.villageNameHi ?? ""),
             year: p.year,
             credit: p.credit,
+            sourceUrl: p.sourceUrl,
           }))}
         />
       </div>

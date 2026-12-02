@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { PhotoTile } from "@/components/site/cards";
+import { PhotoTile, VillageCard } from "@/components/site/cards";
 import { Markdown } from "@/components/site/Markdown";
 import { PageBand } from "@/components/site/SiteChrome";
 import {
   getPhotosForVillage,
+  getPublishedVillages,
   getScheduleForVillage,
   getVillageBySlug,
 } from "@/lib/data";
@@ -37,10 +38,16 @@ async function VillageContent({ params }: Pick<Props, "params">) {
   const village = await getVillageBySlug(slug);
   if (!village) notFound();
 
-  const [schedule, photos] = await Promise.all([
+  const [schedule, photos, allVillages] = await Promise.all([
     getScheduleForVillage(village.id),
     getPhotosForVillage(village.id),
+    getPublishedVillages(),
   ]);
+  // The next three villages in alphabetical order, wrapping round.
+  const index = allVillages.findIndex((v) => v.id === village.id);
+  const moreVillages = [1, 2, 3]
+    .map((step) => allVillages[(index + step) % allVillages.length])
+    .filter((v, i, list) => v && v.id !== village.id && list.indexOf(v) === i);
   const name = pick(locale, village.nameEn, village.nameHi);
   const summary = pick(locale, village.summaryEn, village.summaryHi);
   const deity = pick(locale, village.deityEn, village.deityHi);
@@ -116,8 +123,21 @@ async function VillageContent({ params }: Pick<Props, "params">) {
                 key={photo.id}
                 url={photo.url}
                 caption={pick(locale, photo.captionEn, photo.captionHi)}
-                meta={[photo.year, photo.credit].filter(Boolean).join(" · ")}
+                meta={photo.year ? String(photo.year) : ""}
+                credit={photo.credit}
+                sourceUrl={photo.sourceUrl}
               />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {moreVillages.length > 0 && (
+        <section className="mx-auto mt-20 max-w-6xl px-4">
+          <h2 className="mb-6 font-display text-3xl text-pine-deep">{t.villages.more}</h2>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {moreVillages.map((v) => (
+              <VillageCard key={v.id} village={v} locale={locale} />
             ))}
           </div>
         </section>

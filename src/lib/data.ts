@@ -96,6 +96,7 @@ const photoColumns = {
   captionHi: photos.captionHi,
   year: photos.year,
   credit: photos.credit,
+  sourceUrl: photos.sourceUrl,
   villageId: photos.villageId,
   villageNameEn: villages.nameEn,
   villageNameHi: villages.nameHi,

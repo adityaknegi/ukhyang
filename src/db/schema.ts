@@ -63,6 +63,8 @@ export const photos = pgTable("photos", {
   }),
   year: integer("year"),
   credit: text("credit").notNull().default(""),
+  /** Where the photo came from, e.g. its Wikimedia Commons page. Credits link here. */
+  sourceUrl: text("source_url").notNull().default(""),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
